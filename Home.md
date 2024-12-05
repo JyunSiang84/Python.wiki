@@ -1,4 +1,4 @@
-# My Python Learning Journey
+# My Python Learning
 
 這個 repository 記錄我的 Python 學習過程，包含程式碼範例與學習筆記。
 歡迎來到我的 Python 學習筆記！
