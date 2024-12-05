@@ -10,6 +10,6 @@
 - [Python 基礎語法特性](Basic-Concepts/python-syntax.md)
 - [Python Descriptor 說明](Basic-Concepts/descriptor.md)
 
-2. [物件導向程式設計](./OOP)
-3. [常見問題與解決方案](./FAQ)
-4. [實用技巧](./Tips)
+### 2. [物件導向程式設計](./OOP)
+### 3. [常見問題與解決方案](./FAQ)
+### 4. [實用技巧](./Tips)
