@@ -6,7 +6,7 @@
 
 ## 目錄
 ### 1. [Python 基礎概念](Python/basics)
-- [Python 的主要優勢](/basics/python-advantages.md)
+- [Python 的主要優勢](basics/python-advantages.md)
 - [Python 基礎語法特性](basics/python-syntax.md)
 - [Python Descriptor 說明](basics/descriptor.md)
 
